@@ -10,7 +10,7 @@ const Header = () => {
     { label: "Stories", link: "stories" },
     { label: "Menu", link: "menu" },
     { label: "Gallery", link: "gallery" },
-    { label: "About Us", link: "about" },
+    { label: "Contact Us", link: "contact" },
   ];
 
   // Scrollspy effect
@@ -52,7 +52,10 @@ const Header = () => {
       className={`fixed top-0 left-0 w-full z-400000 transition-transform duration-300 ${
         showHeader ? "translate-y-0" : "-translate-y-full "
       } bg-white/30 backdrop-blur-md`}
-      style={{ WebkitBackdropFilter: "blur(12px)" }}
+      style={{
+        WebkitBackdropFilter: "blur(12px)",
+        boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
+      }}
     >
       <div className="flex justify-between items-center px-8 py-4 relative font-antic text-[#552729]">
         {/* Logo */}
@@ -65,10 +68,10 @@ const Header = () => {
             <a
               key={idx}
               href={menu.link !== "#" ? `#${menu.link}` : "#"}
-              className={`font-medium transition ${
+              className={`relative pb-1 font-medium transition border-t-2 ${
                 activeSection === menu.link
-                  ? "text-[#09DCD5]"
-                  : "text-[#black] hover:text-[#09DCD5]"
+                  ? "border-[#552729] text-[#552729]"
+                  : "border-transparent text-[#552729] hover:border-[#552729]"
               }`}
             >
               {menu.label}

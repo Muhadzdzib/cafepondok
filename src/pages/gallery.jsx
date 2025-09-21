@@ -14,77 +14,30 @@ export default function Gallery() {
       </h1>
 
       {/* Masonry layout pakai columns */}
-      <div className="columns-1 sm:columns-2 md:columns-3 lg:columns-5 gap-4 space-y-4">
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img1}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img2}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img3}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img4}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img5}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img6}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img7}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img1}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img2}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img3}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img4}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img5}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img6}
-          alt="gallery-photo"
-        />
-        <img
-          className="w-full  object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
-          src={img7}
-          alt="gallery-photo"
-        />
+      <div className="columns-2 sm:columns-2 md:columns-3 lg:columns-5 gap-4 space-y-4">
+        {[
+          img1,
+          img2,
+          img3,
+          img4,
+          img5,
+          img6,
+          img7,
+          img1,
+          img2,
+          img3,
+          img4,
+          img5,
+          img6,
+          img7,
+        ].map((img, idx) => (
+          <img
+            key={idx}
+            className="w-full object-cover object-center break-inside-avoid grayscale hover:grayscale-0 transition duration-300"
+            src={img}
+            alt={`gallery-photo-${idx}`}
+          />
+        ))}
       </div>
     </section>
   );

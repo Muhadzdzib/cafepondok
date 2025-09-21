@@ -258,13 +258,11 @@ const Menu = () => {
           <button
             key={cat}
             onClick={() => setActiveCat(cat)}
-            className={`px-4 py-2 rounded-full font-semibold border transition
-                        ${
-                          activeCat === cat
-                            ? "bg-[#09DCD5] text-white border-[#09DCD5]"
-                            : "bg-white text-gray-700 border-gray-300 hover:bg-[#09DCD5] hover:text-white"
-                        }
-                    `}
+            className={`px-4 py-2 font-semibold transition border-t-2 cursor-pointer ${
+              activeCat === cat
+                ? "border-[#552729] text-[#552729]"
+                : "border-transparent text-gray-700 hover:border-[#552729] hover:text-[#552729] hover:scale-105"
+            }`}
           >
             {cat}
           </button>
@@ -280,7 +278,9 @@ const Menu = () => {
               className="w-45 h-50 object-cover rounded-lg"
             />
             <div className="flex-1 flex flex-col">
-              <h3 className="font-bold text-lg mb-1 text-[#552729]">{item.name}</h3>
+              <h3 className="font-bold text-lg mb-1 text-[#552729]">
+                {item.name}
+              </h3>
               <span className="text-[#C9C9C9] font-semibold mb-1">
                 {item.price}
               </span>
