@@ -2,7 +2,7 @@ import imgStories from "../assets/img/imgstories.png";
 
 export default function Stories() {
   return (
-    <section id="stories" className="w-full min-h-screen bg-white py-16 px-6">
+    <section id="stories" className="w-full min-h-screen bg-gray-50 py-16 px-6">
       <div className="w-full grid md:grid-cols-[1fr_2fr]">
         {/* === Gambar kiri === */}
         <div className="flex justify-left pt-10">

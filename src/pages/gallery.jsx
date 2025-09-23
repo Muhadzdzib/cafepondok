@@ -8,7 +8,7 @@ import img7 from "../assets/img/gallery/7.webp";
 
 export default function Gallery() {
   return (
-    <section id="gallery" className="w-full min-h-screen bg-white py-16 px-6">
+    <section id="gallery" className="w-full min-h-screen bg-gray-50 py-16 px-6">
       <h1 className="text-5xl font-bold text-right mb-8 text-[#552729]">
         Potret Kenangan Manis
       </h1>
